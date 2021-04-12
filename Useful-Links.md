@@ -1,0 +1,4 @@
+- [Keep a Changelog](https://keepachangelog.com/)
+  - a changelog convention one should follow in order to create useful changelogs
+- [Semantic Versioning](https://semver.org/)
+  - a simple set of rules and requirements that dictate how version numbers are assigned and incremented
